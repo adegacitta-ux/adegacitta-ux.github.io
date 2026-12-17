@@ -1,3 +1,55 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=./rh-citta/"><title>RH Città</title></head>
-<body><p><a href="./rh-citta/">Abrir o RH Città</a></p></body></html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#713c36">
+  <meta name="description" content="Città Boteco de Vinhos — vinho descomplicado, música e boas experiências em Limeira.">
+  <title>Città Boteco de Vinhos | Vinho descomplicado</title>
+  <style>
+    :root{color-scheme:light;--wine:#713c36;--wine-dark:#351d1d;--paper:#f7f6f2;--ink:#282321;--muted:#756b65;--gold:#b99a62;--line:#e7dfd6}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
+    a{color:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.topbar{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px 0}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand-mark{display:grid;place-items:center;width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;color:var(--wine);font-family:Georgia,serif;font-size:24px}.brand-name{font-family:Georgia,serif;font-size:21px;font-weight:700;letter-spacing:.12em}.brand-sub{display:block;color:var(--muted);font-size:9px;letter-spacing:.22em}.nav{display:flex;align-items:center;gap:22px}.nav a{text-decoration:none;font-size:13px;font-weight:650}.nav a:hover{color:var(--wine)}.nav .login{padding:10px 15px;border:1px solid var(--wine);border-radius:999px;color:var(--wine)}
+    .hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 20%,#8b554a 0,transparent 42%),linear-gradient(120deg,#2b1718,#5c302d 60%,#39201f);color:#fff;border-radius:8px;min-height:490px;display:flex;align-items:center}.hero:after{content:"C";position:absolute;right:7%;bottom:-150px;font-family:Georgia,serif;font-size:600px;line-height:1;color:#ffffff08;pointer-events:none}.hero-inner{position:relative;z-index:1;max-width:650px;padding:70px 7%}.eyebrow{color:#e3c99c;text-transform:uppercase;letter-spacing:.24em;font-size:11px;font-weight:750}.hero h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(46px,7vw,78px);font-weight:500;line-height:.99;letter-spacing:-.04em;margin:20px 0}.hero p{max-width:480px;color:#f0e5df;font-size:17px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:999px;text-decoration:none;font-weight:750;font-size:13px}.btn-primary{background:#e7d2ae;color:#321d1a}.btn-outline{border:1px solid #ffffff80;color:#fff}.section{padding:76px 0}.section-head{max-width:620px;margin-bottom:30px}.section h2{font-family:Georgia,serif;font-weight:500;font-size:clamp(32px,4vw,46px);line-height:1.05;margin:10px 0}.section p{color:var(--muted)}.eyebrow-dark{color:var(--wine)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.tile{background:#fff;border:1px solid var(--line);padding:26px;border-radius:7px;min-height:190px}.tile .symbol{font-size:25px}.tile h3{font-family:Georgia,serif;font-size:24px;font-weight:500;margin:16px 0 6px}.tile p{font-size:14px;margin:0}.band{background:#eee8df;border-block:1px solid var(--line)}.band-inner{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:42px 0}.band h2{font-family:Georgia,serif;font-weight:500;font-size:34px;margin:0}.band p{margin:6px 0 0;color:var(--muted)}.band .btn{background:var(--wine);color:#fff;white-space:nowrap}.events{display:grid;grid-template-columns:1fr 1fr;gap:18px}.event{padding:28px;background:var(--wine-dark);color:#fff;border-radius:7px}.event small{color:#e3c99c;text-transform:uppercase;letter-spacing:.18em}.event h3{font:500 29px Georgia,serif;margin:12px 0 4px}.event p{color:#e8dcd5;margin:0}.portal{background:#fff;border:1px solid var(--line);border-radius:7px;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:24px}.portal h3{font:500 28px Georgia,serif;margin:0}.portal p{margin:5px 0 0;font-size:14px}.portal a{color:var(--wine);font-weight:750;text-decoration:none;white-space:nowrap}.note{font-size:12px;color:var(--muted)}footer{background:#281819;color:#f6eee8;padding:36px 0;margin-top:50px}footer .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer p{margin:5px 0;color:#d0c1b8;font-size:13px}
+    @media(max-width:760px){.topbar{align-items:flex-start}.nav{gap:10px;flex-wrap:wrap;justify-content:flex-end}.nav a:not(.login){display:none}.hero{min-height:440px}.hero-inner{padding:55px 26px}.hero:after{font-size:380px;right:-25%;bottom:-90px}.grid{grid-template-columns:1fr}.section{padding:56px 0}.events{grid-template-columns:1fr}.band-inner,.portal{align-items:flex-start;flex-direction:column}.band .btn{white-space:normal}.wrap{width:min(100% - 28px,1120px)}}
+  </style>
+</head>
+<body>
+  <header class="wrap topbar">
+    <a class="brand" href="/" aria-label="Città Boteco de Vinhos, início">
+      <span class="brand-mark">C</span><span><span class="brand-name">CITTÀ</span><span class="brand-sub">BOTECO DE VINHOS</span></span>
+    </a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="#experiencia">O Città</a><a href="#agenda">Agenda</a><a href="#portal">Portal</a>
+      <a class="login" href="/rh-citta/">Acesso da equipe</a>
+    </nav>
+  </header>
+  <main>
+    <section class="wrap hero"><div class="hero-inner">
+      <div class="eyebrow">Limeira · SP</div><h1>Vinho descomplicado.<br>Boteco sem regras.</h1>
+      <p>Um lugar para brindar, comer bem, ouvir música e aproveitar sem cerimônia. Chegue como você é. O resto é com a gente.</p>
+      <div class="actions"><a class="btn btn-primary" href="#agenda">Ver programação</a><a class="btn btn-outline" href="#experiencia">Conheça o Città</a></div>
+    </div></section>
+    <section class="wrap section" id="experiencia">
+      <div class="section-head"><div class="eyebrow eyebrow-dark">Mais que vinho</div><h2>O melhor do boteco, do nosso jeito.</h2><p>Vinho sem complicação, bons petiscos, encontros e música. Aqui a experiência importa mais do que qualquer regra.</p></div>
+      <div class="grid">
+        <article class="tile"><div class="symbol" aria-hidden="true">🍷</div><h3>Vinhos e brindes</h3><p>Descubra rótulos e bebidas para acompanhar cada encontro.</p></article>
+        <article class="tile"><div class="symbol" aria-hidden="true">🍻</div><h3>Comida de boteco</h3><p>Petiscos para compartilhar, conversar e ficar mais um pouco.</p></article>
+        <article class="tile"><div class="symbol" aria-hidden="true">🎶</div><h3>Música e diversão</h3><p>Uma programação feita para transformar a noite em experiência.</p></article>
+      </div>
+    </section>
+    <section class="band"><div class="wrap band-inner"><div><div class="eyebrow eyebrow-dark">Sua próxima noite</div><h2>Já chama a turma.</h2><p>As reservas online e a área do cliente estão em implantação.</p></div><a class="btn" href="#portal">Conhecer o Portal Città</a></div></section>
+    <section class="wrap section" id="agenda">
+      <div class="section-head"><div class="eyebrow eyebrow-dark">Agenda do boteco</div><h2>A semana tem encontro marcado.</h2><p>A programação regular de música ao vivo acontece às sextas e aos sábados, às 20h. Eventos especiais serão divulgados por aqui.</p></div>
+      <div class="events"><article class="event"><small>Sextas-feiras · 20h</small><h3>Música ao vivo</h3><p>Voz, música e bons brindes para começar o fim de semana.</p></article><article class="event"><small>Sábados · 20h</small><h3>Música ao vivo</h3><p>Mais uma noite para reunir a turma no Città.</p></article></div>
+    </section>
+    <section class="wrap section" id="portal">
+      <div class="section-head"><div class="eyebrow eyebrow-dark">Portal Città</div><h2>Tudo conectado. Cada um no seu espaço.</h2><p>Estamos construindo uma experiência digital única para clientes e equipe.</p></div>
+      <div class="portal"><div><h3>Minha Città</h3><p>Em breve: entre com sua conta Google para acompanhar suas reservas e benefícios do Vizinhos do Boteco.</p></div><span class="note">Área do cliente · Em implantação</span></div>
+      <div style="height:12px"></div><div class="portal"><div><h3>RH Città</h3><p>Acesso aos recursos internos de gestão e equipe.</p></div><a href="/rh-citta/">Acessar RH →</a></div>
+      <p class="note" style="margin-top:16px">O acesso ao karaokê será integrado nesta central em uma próxima etapa.</p>
+    </section>
+  </main>
+  <footer><div class="wrap foot"><div><strong style="font-family:Georgia,serif;letter-spacing:.16em">CITTÀ</strong><p>Boteco de Vinhos · Limeira, SP</p></div><p>Vinho descomplicado. Experiência sem regras.</p></div></footer>
+</body>
+</html>
