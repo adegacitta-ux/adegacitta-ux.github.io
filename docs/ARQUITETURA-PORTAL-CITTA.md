@@ -4,12 +4,16 @@
 Unificar a experiência digital do Città Boteco de Vinhos sob um único domínio próprio, preservando as aplicações e os bancos de dados existentes.
 
 ## Endereços propostos
-- `cittaboteco.com.br`: site público e entrada do ecossistema.
-- `rh.cittaboteco.com.br`: RH Città.
-- `karaoke.cittaboteco.com.br`: Fila do Boteco.
-- `cliente.cittaboteco.com.br`: Minha Città (área do cliente).
+- `cittaboteco.com.br/`: site público e entrada do ecossistema.
+- `cittaboteco.com.br/rh-citta/`: RH Città.
+- `cittaboteco.com.br/karaoke/`: Fila do Boteco.
+- `cittaboteco.com.br/minha-citta/`: área do cliente.
 
-Os endereços são uma proposta de arquitetura; domínio, DNS, hospedagem e disponibilidade comercial ainda precisam ser confirmados.
+O domínio sugerido ainda precisa ter disponibilidade confirmada e ser registrado. Os caminhos são a arquitetura inicial preferida, não endereços já publicados.
+
+## Por que começar com caminhos no mesmo domínio
+O RH atual tem um fluxo específico de autenticação Google para iPhone/PWA: o retorno do login usa uma página hospedada no domínio raiz `adegacitta-ux.github.io`. O repositório `adegacitta-ux.github.io` contém hoje essa página de retorno e a rota `/rh-citta/`. Manter portal e aplicações no mesmo domínio ajuda a preservar o fluxo de retorno e reduz a complexidade de cookies e autenticação entre subdomínios.
+A migração para o domínio próprio exigirá atualizar e testar a configuração de domínio autorizado e o retorno OAuth do Firebase, especialmente no iOS instalado como PWA.
 
 ## Aplicações e responsabilidades
 - **Portal público:** apresentação, cardápio, agenda, informações e início de reserva.
@@ -25,15 +29,15 @@ Os endereços são uma proposta de arquitetura; domínio, DNS, hospedagem e disp
 5. Cada cliente só pode ler e alterar os próprios dados permitidos. Dados administrativos, financeiros e dados de outros clientes ficam bloqueados por regras.
 6. Reservas devem ter ID estável e fluxo idempotente. O site não deve gravar diretamente em coleções internas do RH; a integração deve passar por API/Cloud Functions com validação de dados e autorização.
 7. Manter Realtime Database do karaokê isolado. Integrações futuras devem usar endpoints explícitos, sem expor credenciais ou regras administrativas.
-8. Configurar domínios autorizados no Firebase Authentication, OAuth Google, HTTPS, DNS e políticas de cookies conforme o domínio final.
+8. Configurar o domínio próprio em Firebase Authentication, OAuth Google, HTTPS e DNS. Não remover o domínio atual até validar todos os fluxos.
 9. Fazer migração gradual, com testes e possibilidade de rollback. Não alterar produção do RH ou do karaokê durante a implantação inicial do portal.
 
 ## Fases
 ### Fase 1 — Fundação
 - Portal público inicial no domínio raiz.
 - Documentação de arquitetura.
-- Definição dos subdomínios e hospedagem.
 - Preservar a rota atual de retorno de autenticação do RH.
+- Preparar roteamento dos módulos sob o mesmo domínio.
 
 ### Fase 2 — Minha Città
 - Login Google.
@@ -53,7 +57,7 @@ Os endereços são uma proposta de arquitetura; domínio, DNS, hospedagem e disp
 - Testes mobile, segurança, SEO e publicação gradual.
 
 ## Decisões ainda necessárias
-- Confirmar o domínio disponível e registrar em nome da empresa/responsável escolhido.
+- Confirmar disponibilidade e registrar o domínio em nome da empresa/responsável escolhido.
 - Definir provedor de hospedagem e DNS.
 - Confirmar quais benefícios do Vizinhos do Boteco serão exibidos e como serão validados.
 - Aprovar política de privacidade, termos e regras de cancelamento de reservas.
